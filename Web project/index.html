@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Website Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Phishing Detector</h1>
+        <p class="subtitle">Protect yourself from suspicious websites</p>
+        <div class="input-group">
+            <label for="urlInput">Enter Website URL</label>
+            <input type="text" id="urlInput" placeholder="https://example.com" autocomplete="off">
+        </div>
+        <button id="scanBtn" onclick="scanURL()">Scan URL</button>
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Analyzing URL...</p>
+        </div>
+        <div class="results" id="results">
+            <div class="score" id="score"></div>
+            <div class="verdict" id="verdict"></div>
+            <div class="red-flags" id="redFlags"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
